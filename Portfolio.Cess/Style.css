@@ -1,0 +1,106 @@
+body{
+    background-color:rgb(13, 13, 53);
+    margin: 0;
+    padding: 0;
+   
+
+}   
+.navigation{
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 15px 30px;
+    background: #111;
+    color: rgb(228, 212, 212);
+   
+  
+}
+
+.navlink{
+    color: rgb(221, 221, 236);
+    text-decoration:none;
+    text-align: center;
+    padding-right: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+
+}
+.int{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+    padding: 50px;
+}
+
+.image img{
+    width: 250px;
+    transition: 0.3s;
+}
+.image img:hover{
+    transform: scale(1.04);
+}
+
+.intro{
+    max-width: 500px;
+    color: rgb(209, 202, 202);
+    
+}
+.about-em{
+    text-align: center;
+    color: aliceblue;
+}
+.about-code{
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+}
+.skill-daw{
+    
+    text-align: center;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.skills{
+    margin-left: 50px;
+    margin-right: 50px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.project{
+    text-align: center;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.Goals{
+    text-align: center;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+.contactme{
+    text-align: center;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    text-decoration-line: none;
+}
+.Experience{
+    text-align: center;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+}
+.school img{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+.container{
+    padding: 60px;
+    text-align: left;
+}
